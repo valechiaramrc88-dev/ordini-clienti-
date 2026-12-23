@@ -29,7 +29,7 @@ C) Vercel
    l'indirizzo che finisce con .vercel.app
 
 D) Prova prima di mandarlo
-1. Apri il link dal telefono, scegli un prodotto e mandati la richiesta.
+1. Apri il link dal telefono, scegli un prodotto e manda un ordine di prova.
 2. Clienti normali:  https://IL-TUO-LINK.vercel.app
 3. Rivenditori:      https://IL-TUO-LINK.vercel.app/#attivita
 
